@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEON ARCHIVE — FEEDBACK</title>
+    <link rel="stylesheet" href="../../public/styles/main.css" />
+    <link rel="stylesheet" href="feedback.css" />
+  </head>
+  <body data-page="feedback">
+    <div id="grid-horizon"></div>
+
+    <div class="page-shell">
+      <header class="window window-panel top-nav">
+        <div class="window-titlebar">
+          <span class="window-title">SYS-MAIN-MENU.EXE</span>
+          <span class="window-control">_ ◻ X</span>
+        </div>
+        <div class="window-body menu-body">
+          <a class="nav-link" href="../../public/index.html">HOME</a>
+          <a class="nav-link" href="../../public/photos.html">PHOTOS</a>
+          <a class="nav-link" href="./feedback.html">FEEDBACK</a>
+          <a class="nav-link" href="../../public/credits.html">CREDITS</a>
+        </div>
+      </header>
+
+      <main class="window-grid">
+        <section class="window window-panel feedback-window">
+          <div class="window-titlebar">
+            <span class="window-title">SIGNAL-POST</span>
+          </div>
+          <div class="window-body">
+            <form id="feedback-form" class="feedback-form">
+              <label>
+                NAME
+                <input type="text" id="feedback-name" required placeholder="your handle" />
+              </label>
+              <label>
+                EMAIL
+                <input type="email" id="feedback-email" required placeholder="you@example.com" />
+              </label>
+              <label>
+                MESSAGE
+                <textarea id="feedback-message" rows="5" required placeholder="your note to the archive"></textarea>
+              </label>
+              <div class="button-row">
+                <button type="button" id="send-code" class="action-button">SEND CODE</button>
+                <button type="button" id="verify-code" class="action-button">VERIFY &amp; SUBMIT</button>
+              </div>
+            </form>
+            <div id="verification-status" class="status-box">enter your email and send the code to begin.</div>
+            <div id="debug-code" class="debug-box"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="feedback.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEON ARCHIVE — PHOTOS</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body data-page="photos">
+    <div id="grid-horizon"></div>
+
+    <div class="page-shell">
+      <header class="window window-panel top-nav">
+        <div class="window-titlebar">
+          <span class="window-title">SYS-MAIN-MENU.EXE</span>
+          <span class="window-control">_ ◻ X</span>
+        </div>
+        <div class="window-body menu-body">
+          <a class="nav-link" href="index.html">HOME</a>
+          <a class="nav-link" href="photos.html">PHOTOS</a>
+          <a class="nav-link" href="credits.html">CREDITS</a>
+        </div>
+      </header>
+
+      <main class="window-grid">
+        <section class="window window-panel gallery-window">
+          <div class="window-titlebar">
+            <span class="window-title">ARCHIVE GRID</span>
+          </div>
+          <div class="window-body">
+            <p class="section-label">ARTIFACT-WINDOWS</p>
+            <p class="text">Drop files into <code>/photos</code> and refresh to populate the archive.</p>
+          </div>
+        </section>
+
+        <section class="window window-panel artifact-window-panel">
+          <div class="window-body artifact-body">
+            <div id="photo-status" class="status-note">loading artifacts...</div>
+            <div id="artifact-grid" class="artifact-grid"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="viewer-overlay" class="viewer-overlay" aria-hidden="true">
+      <div class="viewer-window window-panel">
+        <div class="window-titlebar viewer-titlebar">
+          <span id="viewer-title" class="window-title">ARCHIVE VIEWER</span>
+          <span class="window-control viewer-close" id="viewer-close">_ ◻ X</span>
+        </div>
+        <div class="viewer-body">
+          <div class="viewer-stage">
+            <button id="viewer-prev" class="viewer-nav viewer-nav-left">◀</button>
+            <div class="viewer-image-frame">
+              <img id="viewer-image" class="viewer-image" src="" alt="" />
+              <div class="viewer-caption" id="viewer-caption"></div>
+            </div>
+            <button id="viewer-next" class="viewer-nav viewer-nav-right">▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
