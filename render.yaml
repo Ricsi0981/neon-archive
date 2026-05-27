@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: neon-archive
+    env: node
+    plan: free
+    region: frankfurt
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
