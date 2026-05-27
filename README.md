@@ -37,3 +37,17 @@ Retro cyberpastel photo archive with a Node.js backend and a vanilla HTML/CSS/JS
 
 - `public/fonts/VCR_OSD_MONO_1.001.ttf` is referenced in CSS, but the font file is not included here. Add it manually if you want the authentic VCR typeface.
 - `.env.example` shows the Supabase variables for future integration.
+
+## Hosting
+
+This repository is a full Node.js application and must be hosted on a Node-capable service. GitHub Pages is not suitable because it only serves static files and cannot run the backend API.
+
+### Recommended deployment
+
+- Use Render, Railway, Fly.io, Heroku, or another Node host.
+- The app starts with `npm start` and listens on port `3000`.
+- Static files are served from `public/`, and API routes are handled by `server/index.js`.
+
+### Docker deployment
+
+A `Dockerfile` is included so you can deploy the app as a container if your host supports Docker.
