@@ -17,22 +17,22 @@
           <span class="window-control">_ ◻ X</span>
         </div>
         <div class="window-body menu-body">
-          <a class="nav-link" href="../../public/index.html">HOME</a>
-          <a class="nav-link" href="../../public/photos.html">PHOTOS</a>
-          <a class="nav-link" href="./feedback.html">FEEDBACK</a>
-          <a class="nav-link" href="../../public/credits.html">CREDITS</a>
+          <a class="nav-link" href="../../public/index.html">KEZDŐLAP</a>
+          <a class="nav-link" href="../../public/photos.html">FOTÓK</a>
+          <a class="nav-link" href="./feedback.html">VISSZAJELZÉS</a>
+          <a class="nav-link" href="../../public/credits.html">KREDITEK</a>
         </div>
       </header>
 
       <main class="window-grid">
         <section class="window window-panel feedback-window">
           <div class="window-titlebar">
-            <span class="window-title">SIGNAL-POST</span>
+            <span class="window-title">JELZŐ-POST</span>
           </div>
           <div class="window-body">
             <form id="feedback-form" class="feedback-form">
               <label>
-                NAME
+                NÉV
                 <input type="text" id="feedback-name" required placeholder="your handle" />
               </label>
               <label>
@@ -40,15 +40,15 @@
                 <input type="email" id="feedback-email" required placeholder="you@example.com" />
               </label>
               <label>
-                MESSAGE
+                ÜZENET
                 <textarea id="feedback-message" rows="5" required placeholder="your note to the archive"></textarea>
               </label>
               <div class="button-row">
-                <button type="button" id="send-code" class="action-button">SEND CODE</button>
-                <button type="button" id="verify-code" class="action-button">VERIFY &amp; SUBMIT</button>
+                <button type="button" id="send-code" class="action-button">KÓD KÜLDÉSE</button>
+                <button type="button" id="verify-code" class="action-button">ELLENŐRZÉS &amp; ELKÜLDÉS</button>
               </div>
             </form>
-            <div id="verification-status" class="status-box">enter your email and send the code to begin.</div>
+            <div id="verification-status" class="status-box">add meg az emailed és küldj egy kódot a kezdéshez.</div>
             <div id="debug-code" class="debug-box"></div>
           </div>
         </section>
